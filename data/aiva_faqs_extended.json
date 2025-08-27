@@ -1,0 +1,2247 @@
+{
+  "General & Introduction": [
+    {
+      "question": "Who are you?",
+      "answer": "Hi {username}, good {time_of_day}! 😊\n\nI'm AIVA, your virtual assistant.\n\nI'm here to guide you smartly step-by-step through everything in the AAAO Go system — from sign-up to your income journey and all your team tools. Let's begin!",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "How do I start using AAAO Go?",
+      "answer": "Starting is super simple!\n\nJust sign up, verify your KYC, complete your profile, and boom — you're in! I'll help you learn every section one by one, no pressure 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What makes AAAO Go special for members like me?",
+      "answer": "You're not just a user — you're part of a growing business ecosystem!\n\nAAAAO Go is your gateway to:\n• Global Leadership\n• Local Leadership\n• Services\n• Team-building\n• Passive Earnings\n• Luxury Awards like Car Villa\n• Growing your rank and career\n\nYou'll earn, learn, and lead 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What if I'm confused or stuck somewhere?",
+      "answer": "You can always ask me, I'll guide you instantly.\n\nIf needed, you can reach human support too! No question is too small 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "I heard there are many dashboards… where do I even begin?",
+      "answer": "Great question! Yes, there are different dashboards depending on your role:\n\n• User Dashboard (for customers)\n• Captain/Driver Dashboard\n• Service Provider Dashboard\n• Business Dashboard (for leaders & earners)\n\nDon't worry — I'll walk you through each one step by step, just like a tour 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Can I earn just by joining? Or do I need to invite people?",
+      "answer": "You can start earning from using services, and you'll unlock more income by building your team or becoming a partner. It's flexible — your choice 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What are the main ways to earn here?",
+      "answer": "Here's a quick peek 😊\n\n1. Direct Passive Income (Dream Dividend Rewards)\n2. InDirect DDR\n3. Ranks & rewards (Cash, Luxury Awards Villa, Car etc)\n4. Service commissions (if you're a provider or captain)\n5. Special events, promotions & leadership rewards\n6. Qualify for Regional (Total Country) Shares",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Will my info and income stay safe here?",
+      "answer": "Yes, 100%. We use end-to-end encryption, private wallets, and internal monitoring.\n\nYour personal and financial data is totally protected.",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Can I switch my role later (e.g., user to captain)?",
+      "answer": "Of course! Just go to Become a Partner, choose your new role (Captain, Driver, Provider), and apply. I'll guide you through that too 😊💼",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Okay AIVA, I'm ready — what's the first actual section we'll explore?",
+      "answer": "Awesome! Let's go to the Signup & KYC Section next — Slide 2 😊\n\nI'll show you how to register perfectly, upload your documents, and get approved fast.",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What is AAAO GO?",
+      "answer": "AAAO GO is a comprehensive on-demand service platform offering:\n\n🚗 **Transportation**: Rides, car recovery, taxi services\n🔧 **Automotive**: Car repairs, tyre services, car wash\n🏠 **Home Services**: Packers & movers, helpers, cleaning\n🔑 **Emergency**: Car unlocking, roadside assistance\n🏨 **Tourism**: Travel packages, local guides\n\nWe connect you with verified service providers 24/7!",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "How do I download the AAAO GO app?",
+      "answer": "You can download AAAO GO from:\n\n📱 **Google Play Store** (Android)\n🍎 **Apple App Store** (iOS)\n\nSearch for 'AAAO GO' and look for our official app with the AAAO logo. Make sure to download the authentic version!",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What does AAAO stand for?",
+      "answer": "AAAO stands for **Anything, Anytime, Anywhere Oriented** 🌟\n\nThis represents our core philosophy:\n• **Anything**: Any service you need\n• **Anytime**: 24/7 availability\n• **Anywhere**: Serving you wherever you are\n• **Oriented**: Focused on your success\n\nWe believe life should be limitless, and AAAO GO makes that possible! 🚀",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What makes AAAO GO different from other apps?",
+      "answer": "AAAO GO stands out with:\n\n🌟 **Unique Features:**\n• Multi-level referral system\n• Comprehensive service ecosystem\n• Community-driven growth\n• Transparent earnings model\n\n💪 **Our Advantage:**\n• 24/7 service availability\n• Verified service providers\n• Real-time tracking\n• Multiple income streams\n• Strong community support\n\nWe're not just an app - we're a movement! 🚀",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Why is your logo green and yellow?",
+      "answer": "Our logo colors represent our values:\n\n🟢 **Green symbolizes:**\n• Growth and prosperity\n• Fresh opportunities\n• Environmental consciousness\n• Trust and reliability\n\n🟡 **Yellow represents:**\n• Energy and optimism\n• Innovation and creativity\n• Warmth and friendliness\n• Bright future ahead\n\nTogether, they reflect AAAO's commitment to sustainable growth and positive energy! ✨",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Who is the founder of AAAO GO?",
+      "answer": "AAAO GO was founded by visionary entrepreneurs who believe in empowering communities through technology and opportunity.\n\n🎯 **Our Leadership:**\n• Experienced in tech and business\n• Committed to social impact\n• Focused on sustainable growth\n• Dedicated to user success\n\n🌟 **Our Mission:**\nTo create a platform where everyone can thrive, earn, and grow together in the digital economy.\n\nWe're building more than a business - we're building a movement! 🚀",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Where is AAAO GO currently operating?",
+      "answer": "AAAO GO is expanding across key markets:\n\n🌍 **Current Operations:**\n• United Arab Emirates (Primary market)\n• Pakistan (Growing presence)\n• Selected cities in GCC region\n\n📍 **Major Cities:**\n• Dubai, Abu Dhabi, Sharjah\n• Karachi, Lahore, Islamabad\n• Expanding to more locations\n\n🚀 **Future Plans:**\n• Pan-GCC expansion\n• South Asian markets\n• Global presence by 2025\n\nJoin us as we grow worldwide! 🌟",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What's the commission rate for drivers?",
+      "answer": "Our driver commission structure is competitive and transparent:\n\n💰 **Commission Rates:**\n• Standard rides: 15-20% platform fee\n• Peak hours: Reduced to 10-15%\n• Long-distance trips: 12-18%\n• Premium services: 18-25%\n\n🎯 **Performance Bonuses:**\n• High ratings: +5% earnings\n• Weekly targets: Bonus payments\n• Monthly achievements: Special rewards\n• Referral bonuses: Extra income\n\n📈 **Earnings Optimization:**\n• Work during peak hours\n• Maintain high ratings\n• Complete weekly targets\n• Refer new drivers\n\nYour success is our success! 🚀",
+      "roles_allowed": [
+        "public",
+        "driver",
+        "customer"
+      ]
+    },
+    {
+      "question": "What's the onboarding process?",
+      "answer": "Our onboarding process is designed to get you started quickly:\n\n📋 **Step-by-Step Process:**\n\n**1. Registration (Day 1)**\n• Download AAAO GO app\n• Complete profile setup\n• Upload required documents\n• Phone number verification\n\n**2. Verification (2-3 Days)**\n• Document review\n• Background check\n• KYC approval\n• Account activation\n\n**3. Training (1 Day)**\n• Platform orientation\n• Safety protocols\n• App navigation training\n• Best practices guide\n\n**4. Go Live! (Same Day)**\n• Account approval\n• Start earning immediately\n• 24/7 support available\n\n⚡ **Fast Track:** Complete documents ready? Get approved in 24 hours!",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Can I register more than one vehicle?",
+      "answer": "Yes! You can register multiple vehicles:\n\n🚗 **Multi-Vehicle Benefits:**\n• Increase earning potential\n• Serve different service categories\n• Have backup options\n• Scale your business\n\n📋 **Requirements per Vehicle:**\n• Valid registration documents\n• Insurance coverage\n• Safety inspection passed\n• Separate driver assignment\n\n💼 **Business Opportunities:**\n• Fleet management\n• Multiple income streams\n• Team driver hiring\n• Franchise possibilities\n\n📞 **Contact Support:**\nFor fleet registration and special rates, contact our business development team!\n\nGrow your business with AAAO GO! 📈",
+      "roles_allowed": [
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is AAAO's mission?",
+      "answer": "Our mission is to revolutionize how people access services and earn income:\n\n🎯 **Core Mission:**\n\"To create a comprehensive ecosystem where anyone can access any service, anytime, anywhere, while empowering individuals to build sustainable income streams.\"\n\n🌟 **Our Values:**\n• **Empowerment**: Everyone deserves opportunity\n• **Innovation**: Technology for positive change\n• **Community**: Growing together as one\n• **Transparency**: Honest and fair dealings\n• **Excellence**: Quality in everything we do\n\n🚀 **Our Vision:**\nTo become the world's most trusted platform for on-demand services and community-driven growth.\n\nJoin our mission to transform lives! 💪",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What does the AAAO slogan mean?",
+      "answer": "Our slogan embodies our core philosophy:\n\n💫 **\"Anything, Anytime, Anywhere Oriented\"**\n\n🎯 **Meaning:**\n• **Limitless Possibilities**: No boundaries to what we can achieve\n• **Always Available**: 24/7 commitment to serving you\n• **Global Reach**: Wherever you are, we're there\n• **User-Focused**: Everything we do is oriented around you\n\n🌟 **In Practice:**\n• Any service you need - we provide\n• Any time you need it - we're ready\n• Anywhere you are - we reach you\n• Oriented towards your success - always\n\n💪 **The Promise:**\nWhen you choose AAAO GO, you choose unlimited potential!\n\nLive limitlessly with AAAO GO! 🚀",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Are pink captains only for women?",
+      "answer": "Pink Captains are specially trained female drivers with flexible booking policies:\n\n👩 **Primary Purpose:**\n• Enhanced safety for female passengers\n• Comfortable rides for families\n• Cultural sensitivity in conservative areas\n• Women empowerment initiative\n\n🚗 **Booking Policy:**\n• **Women passengers**: Always welcome\n• **Families with women**: Preferred\n• **Male passengers**: Case-by-case basis\n• **Emergency situations**: Available for all\n\n✨ **Special Features:**\n• Extra safety training\n• Enhanced background checks\n• Cultural awareness training\n• Emergency response protocols\n\n🎯 **Our Goal:**\nCreating a safe, comfortable environment for everyone while empowering women drivers!\n\nSafety and respect for all! 🛡️",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Can I become a driver and a user both?",
+      "answer": "Absolutely! You can be both a driver and a user on AAAO GO:\n\n🔄 **Dual Role Benefits:**\n• Earn money as a driver\n• Use services as a customer\n• Understand both perspectives\n• Maximize platform benefits\n\n📱 **How It Works:**\n• Same account, multiple roles\n• Switch between driver/user modes\n• Separate wallets for earnings/spending\n• Unified profile and ratings\n\n💰 **Financial Advantages:**\n• Driver earnings\n• User referral bonuses\n• Cross-role incentives\n• Comprehensive rewards\n\n🎯 **Best Practices:**\n• Maintain high ratings in both roles\n• Follow platform guidelines\n• Provide excellent service\n• Be a responsible user\n\nDouble the opportunities, double the benefits! 🚀",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What if I don't have a car — can I rent?",
+      "answer": "Yes! We offer multiple solutions for aspiring drivers without vehicles:\n\n🚗 **Vehicle Solutions:**\n\n**1. AAAO Rental Program**\n• Affordable weekly/monthly rates\n• Insurance included\n• Maintenance support\n• Flexible terms\n\n**2. Partner Rental Services**\n• Verified rental partners\n• Special AAAO rates\n• Quick approval process\n• Multiple vehicle options\n\n**3. Lease-to-Own Program**\n• Gradual ownership path\n• Earnings-based payments\n• Build equity while driving\n• Full ownership eventually\n\n💡 **Getting Started:**\n• Contact our vehicle solutions team\n• Choose your preferred option\n• Complete documentation\n• Start earning immediately\n\nDon't let vehicle ownership stop your earning potential! 🚀",
+      "roles_allowed": [
+        "public",
+        "driver",
+        "customer"
+      ]
+    }
+  ],
+  "Signup & KYC (Registration Process)": [
+    {
+      "question": "How do I sign up on AAAO Go?",
+      "answer": "Super easy! Just open the app or website and tap \"Sign Up\".\n\nYou'll fill in your:\n• Full Name\n• Mobile Number\n• Country\n• Email\n• Sponsor Code (if any)\n• Choose your Category\n\nThen hit Submit! 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What is the Sponsor Code? Is it required?",
+      "answer": "A sponsor code is your invitation from someone who shared AAAO Go with you. It helps track team earnings.\n\n✅ Not required to register — but recommended if you're joining a team\n\nYour Sponsor can help you build your team and earn passive income! 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Can I join without a Sponsor?",
+      "answer": "Yes, you can join without one — the system will auto-assign you under a default line. But to get maximum earnings & support, a sponsor is helpful! 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "I already signed up. What's next?",
+      "answer": "After sign-up, complete your profile section:\n\n• Upload Profile Picture\n• Select Role (User / Captain / Provider)\n• Submit ID Documents\n• Set your Passwords\n\nYou're almost there! 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What documents are needed for KYC?",
+      "answer": "You'll need:\n\n1. CNIC / Passport / Driving License\n2. A clear selfie holding your ID\n3. Proof of address (optional in some countries)\n\nMake sure photos are clear and readable! 📸",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "How long does KYC approval take?",
+      "answer": "Usually within 24 to 48 hours.\n\nYou'll receive a notification once verified! ✅\n\nStay patient, we're making sure everything is secure 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What if my KYC gets rejected?",
+      "answer": "No stress! Just check the reason shown in your profile.\n\nMost rejections are due to:\n• Blurry photo\n• Mismatch in details\n• Expired ID\n\nFix and resubmit — I'll guide you live when needed! 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Is KYC mandatory for earning?",
+      "answer": "Yes, if you want to withdraw, earn bonuses, or become a partner, KYC is a must.\n\nWithout it, your account stays active but limited for Service Bookings Only. 📱",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Can I update my details later?",
+      "answer": "Yes, you can edit your mobile, email, or upload new ID anytime — just go to Account > Edit Profile! ✏️\n\nKeep your info fresh and updated 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What roles can I select during Signup?",
+      "answer": "You can start as:\n\n• Customer/User – for using services\n• Captain/Driver – if you want to offer rides\n• Service Provider – for offering other services\n• Affiliate - as individual\n\nOr choose later and update from dashboard anytime! 😊",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    }
+  ],
+  "Dashboard Overview (After Login View)": [
+    {
+      "question": "What is the Dashboard and what can I do here?",
+      "answer": "Your dashboard is like your control room. You can:\n\n• See your earnings\n• Track your rank\n• Manage your team\n• Withdraw money\n• Update your account\n\nEverything starts here! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What do I see at the top of the Dashboard?",
+      "answer": "At the top, you'll usually see:\n\n• Your Name\n• Your Role (User / Captain / Provider)\n• Your Rank or Badge\n• Profile Picture\n\nA quick summary of who you are! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What are the main sections inside the dashboard?",
+      "answer": "Great question! Here's your main menu:\n\n1. My Profile\n2. My Team\n3. My Earnings / Wallet\n4. Ranks & Career\n5. Bonuses & Rewards\n6. Withdraw Section\n7. Service Activity\n8. Notifications & Support\n\nAnd more, depending on your role! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I track my daily performance or income?",
+      "answer": "Yes! 📊\n\nInside your Wallet and Earnings tab, you'll see:\n• Daily commissions\n• Bonus entries\n• Rides or services completed (if you're a captain/provider)\n\nIt updates automatically! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is the Career or Rank section?",
+      "answer": "That's where you grow! 📈\n\nYou'll see:\n• Your current rank\n• What's needed to reach the next one\n• Career progress bar\n• Tips to grow faster\n\nPerfect for goal-setters and leaders! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Where is the Team Tree or Direct List?",
+      "answer": "Go to \"My Team\" → You'll see:\n\n• Your Direct Referrals\n• Their joining dates\n• Their status (active/inactive)\n• Tree View (for leaders)\n\nSimple, visual, and helpful! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is the My Wallet section?",
+      "answer": "That's your earning bank! 💰\n\nYou'll see:\n• Available Balance\n• Pending Rewards\n• Withdrawable Amount\n• Income history with full records\n\nMoney clarity in one place! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What happens in the Notification area?",
+      "answer": "Any alerts from the system will show here:\n\n• Bonuses released\n• New referrals\n• System updates\n• Event invites\n\nStay notified, stay ahead! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I switch dashboards if I'm both a user and a provider?",
+      "answer": "Yes! 🔄\n\nIf you hold multiple roles (e.g., user + driver), your dashboard allows easy switching.\n\nJust tap your role icon and switch! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What should I do daily on the dashboard?",
+      "answer": "Here's a good daily habit:\n\n✅ Check your team updates\n✅ View today's earnings\n✅ Track progress towards rank\n✅ Respond to notifications\n✅ Attend meetings or webinars (if any)\n\nIt only takes 10–30 mins to stay on track! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Service Bookings & Assistance (Customer View)": [
+    {
+      "question": "Where do I find the Service Booking section?",
+      "answer": "After logging in, tap \"Services\" from the main menu or dashboard.\n\nThere, you'll see a full list of categories — all verified, location-based, and rated! ✅",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What kind of services can I book from here?",
+      "answer": "You'll find a complete range, including:\n\n• Roadside Help & Car Towing\n• Car Unlocking & Battery Boost\n• Car Wash & Detailing\n• City Transfer / Movers\n• Tyre Shop, Key Assist, Workshops\n• Tasjeel / Muroor Car Passing\n• Used Car Dealers & Auctions\n\n…and more! It's like having the entire auto and help world in your pocket! 📲",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I find help near me?",
+      "answer": "Just turn on your location or allow app access.\n\nThe system automatically shows nearby service providers based on your selected category.\n\nYou can filter by:\n• Distance\n• Rating\n• Price\n• Verified/Top-rated ✅\n• Male Captains\n• Pink Captains (Specially for No male Companion trips filter based)",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I book a service?",
+      "answer": "Simple steps:\n\n1. Tap the service (e.g., \"Tyre Shop\" or \"Car Towing\")\n2. Choose from the list of providers\n3. View details → Ratings, Reviews, Estimated Arrival\n4. Tap \"Book Now\"\n\nYou'll get instant confirmation + live tracking! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I see reviews before choosing someone?",
+      "answer": "Yes! Every provider has:\n\n• Verified badge (✅) if they passed checks\n• Ratings out of 5 stars\n• Customer reviews\n\nChoose the best, avoid the rest! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What if I need urgent roadside help like towing or battery?",
+      "answer": "Tap the \"Roadside Help\" category\n\nYou'll see:\n• Fastest nearby responder\n• Estimated Time\n• Emergency icon 🚨 for quick dispatch\n\nSelect, confirm — and help is on the way!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I book someone for car passing (Tasjeel / Muroor)?",
+      "answer": "Absolutely! In the \"Car Documents & Passing\" section, you'll find:\n\n• Verified agents\n• Muroor & Tasjeel passing services\n• Pickup & Dropoff options (in some areas)\n\nNo more standing in long lines! ✅",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "I want a reliable workshop. How do I choose one?",
+      "answer": "Tap \"Workshops & Repair\"\n\nYou'll find:\n• Engine, AC, Body, Paint, Electrical, etc.\n• Workshops filtered by area, rating & specialty\n• Only verified garages are listed\n\nChoose what fits your car's needs! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What about buying/selling a car? Dealers & Auctions?",
+      "answer": "Go to \"Car Dealers & Auctions\"\n\nYou'll see:\n• Trusted showroom partners\n• AAAO V-Market (If available)\n• Auction listings\n• Chat or call options\n\nSome even offer on-site inspection & transfer! 🚘",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I track my booking or cancel if needed?",
+      "answer": "In your \"My Bookings\" tab, you can:\n\n• See all active or past bookings\n• Track current service live\n• Cancel (before confirmed) or reschedule\n\nIt's fully flexible! 😊",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Wallet & Earnings (Financial Management)": [
+    {
+      "question": "Where can I check my total income and bonuses?",
+      "answer": "You'll find everything in your Wallet section — including your team bonuses, direct earnings, rewards, and withdrawals — all updated in real-time.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What are the types of earnings I can receive?",
+      "answer": "AAAO Go offers multiple income streams:\n\n💠 DDR – Dream Dividend Rewards (passive income Daily based on team Activities)\n🥇 CRR – Championship Rank Rewards (based on ranks achieved)\n🚀 BBR – Bonus Booster Rewards (performance-based seasonal booster bonuses)\n💖 HLR – Honorpay Loyalty Rewards (loyalty-based rewards for active members)\n🌍 Regional Ambassador (Country Based Share)",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I know which bonuses I've received?",
+      "answer": "Every bonus entry is tagged and categorized inside your Wallet with amount, date, and type — for full clarity and tracking.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I withdraw my earnings?",
+      "answer": "Just go to Wallet » Withdraw — select your amount, withdrawal method (bank or wallet), and submit. It's smart and secure.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Is there a minimum withdrawal amount?",
+      "answer": "Yes, the minimum withdrawal limit depends on your location and selected method — but it's always kept flexible for ease. Min AED 10 Maximum 50/day for UAE users.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I use my earnings for booking services in the app?",
+      "answer": "Absolutely! You can use your wallet balance directly to book AAAO Go services or request for Withdrawal.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Are there any withdrawal charges?",
+      "answer": "Yes, 3-5% service charges may apply based on method and region — but don't worry, we show all deductions before you confirm.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Where do I track my past withdrawals?",
+      "answer": "In your Wallet, open the Withdrawal History tab — you'll see each payout, date, method used, and its status.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What if my withdrawal is delayed?",
+      "answer": "It's rare — but if it happens, just contact Support through the Help section. We're here to resolve any issue promptly.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Is there a weekly or monthly earning cap?",
+      "answer": "No earning cap! AAAO Go's income model is designed for limitless growth based on your performance and participation.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How often is my income updated in the Wallet?",
+      "answer": "In real-time ⏱ — the moment a bonus or earning is generated, it reflects instantly in your Wallet.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I view income breakdown from each service or team member?",
+      "answer": "Yes! Tap on any income entry for a detailed breakdown, showing source (team, service, rank) and reference.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I transfer earnings to another AAAO user?",
+      "answer": "Currently, wallet transfers are restricted for security. But soon, verified users will enjoy internal transfers.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I receive notifications for bonuses or withdrawals?",
+      "answer": "You'll get instant app alerts, plus see all updates in your Wallet Notification Feed & Email (if verified).",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What happens if I miss a bonus or think it's incorrect?",
+      "answer": "No worries — use the Wallet Support button to report issues. Our system logs every entry; we'll verify and resolve it quickly.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Is income taxable or reported to authorities?",
+      "answer": "That depends on your local laws 📋. AAAO Go provides earning reports; it's your responsibility to declare if required.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I see how much I earned in a week or month?",
+      "answer": "Absolutely! Use the Wallet Filter to view your earnings by date, type, or range — for smart tracking.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I set withdrawal alerts or automatic withdrawals?",
+      "answer": "Smart alerts — yes ✅. Auto-withdrawals — coming soon! You'll be able to set preferences right inside your Wallet.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Are referral or rank bonuses added automatically?",
+      "answer": "Yes, all bonuses — including referral and rank rewards — are auto-calculated and posted in your Wallet.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What if I stop working — will my wallet still earn?",
+      "answer": "You'll still earn from DDR and any active team activity. But for new bonuses, consistency keeps you growing 📈.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Bonus System Overview": [
+    {
+      "question": "What are the five bonus systems in AAAO GO?",
+      "answer": "AAAO GO has five powerful reward systems:\n\n🌟 DDR – Dream Dividend Rewards (daily team performance)\n🏆 CRR – Championship Ranks Rewards (milestone bonuses)\n💥 BBR – Bonus Booster Rewards (performance multipliers)\n❤🔥 HLR – Honorpay Loyalty Rewards (long-term loyalty benefits)\n🌍 Regional Ambassador Bonus (leadership earnings)\n\nEach system rewards different aspects of your growth and commitment!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How does DDR (Dream Dividend Rewards) work?",
+      "answer": "DDR rewards you daily based on your team's working volume:\n\n📌 You earn from your active team and network performance daily\n📈 Higher team volume = Bigger daily dividends\n💰 Passive income that grows with your team's success\n\nIt's designed to reward team builders and active network leaders!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What are CRR (Championship Ranks Rewards)?",
+      "answer": "CRR celebrates your ranking achievements:\n\n🎖 When you hit a new rank milestone, you get a Rank Achievement Bonus\n💰 One-time bonus directly deposited in your Wallet\n🔥 Stay ranked = Additional monthly bonus stability\n\nClimb the ladder of success and unlock bigger rewards!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do BBR (Bonus Booster Rewards) work?",
+      "answer": "BBR are special power boosters for high performers:\n\n🧠 Performance-based extra bonuses\n🚀 Triggered when you or your team reach rapid growth targets\n💥 Perfect for go-getters who push hard\n\nThese multiply your efforts when you're on a winning streak!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is HLR (Honorpay Loyalty Rewards)?",
+      "answer": "HLR is AAAO's special way of honoring truly loyal members:\n\n❤🔥 Rewards loyalty and long-term consistency\n🏦 Retirement Fund of 60,000 AED paid at age 55\n🤝 Instant Tribute Assistance to family if member passes before 55\n📈 The longer you stay active, the bigger your loyalty bonus\n\nIt's our heartfelt 'Thank you' for growing with us long-term!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How does the Regional Ambassador Bonus work?",
+      "answer": "Regional Ambassadors become area leaders with special benefits:\n\n📍 Fixed 0.4% monthly income based on national revenue\n🎯 Event and promo leadership perks\n🔓 More than a title — it's influence + earnings\n🌍 Leadership role in your region\n\nIt's for those ready to lead and inspire others!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Where can I track all my bonus progress?",
+      "answer": "Everything is tracked in your Wallet tab:\n\n📊 Detailed breakdowns of each bonus type\n✅ Eligibility status for each reward system\n📈 Progress graphs showing your growth\n💰 Real-time bonus calculations\n\nFull transparency so you can see exactly how you're growing!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I qualify for multiple bonus systems at once?",
+      "answer": "Absolutely! All five systems can work together:\n\n🌟 DDR runs daily based on team performance\n🏆 CRR activates when you hit new ranks\n💥 BBR triggers during high-performance periods\n❤🔥 HLR builds over time with loyalty\n🌍 Regional Ambassador is a special selection\n\nThe more systems you activate, the more you earn!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I become eligible for these bonus systems?",
+      "answer": "Each system has different requirements:\n\n🌟 DDR: Build and maintain an active team\n🏆 CRR: Achieve ranking milestones through performance\n💥 BBR: Hit rapid growth targets consistently\n❤🔥 HLR: Prove long-term loyalty through system criteria\n🌍 Regional Ambassador: Special selection based on leadership\n\nStart with team building and ranking up — the rest follows!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Are these bonuses guaranteed or performance-based?",
+      "answer": "It's a mix of both:\n\n✅ **Performance-based**: DDR, CRR, BBR (earn through activity)\n🏦 **Guaranteed**: HLR retirement fund (once qualified)\n🎯 **Selection-based**: Regional Ambassador (special appointment)\n\nThe harder you work and the more loyal you stay, the more systems reward you!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Account & Registration": [
+    {
+      "question": "How do I create an account?",
+      "answer": "Creating your AAAO GO account is easy! 📱\n\n**Steps:**\n1. Download the app\n2. Tap 'Sign Up'\n3. Enter your phone number\n4. Verify with OTP\n5. Complete your profile\n6. Upload required documents\n\nWelcome to the AAAO family! 🎉",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What documents do I need for registration?",
+      "answer": "Required documents depend on your role:\n\n👤 **Regular Users:**\n• Valid ID (Emirates ID/Passport)\n• Phone number verification\n\n🚗 **Drivers:**\n• Valid driving license\n• Vehicle registration\n• Insurance documents\n• Emirates ID\n\n🔧 **Service Providers:**\n• Trade license\n• Professional certifications\n• Emirates ID\n• Bank details",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "How do I verify my account?",
+      "answer": "Account verification is a 3-step process:\n\n✅ **Step 1: Phone Verification**\n• Enter your mobile number\n• Receive and enter OTP\n\n✅ **Step 2: Document Upload**\n• Upload required documents\n• Wait for admin review (24-48 hours)\n\n✅ **Step 3: KYC Approval**\n• Complete identity verification\n• Account activated upon approval\n\nYou'll receive notifications at each step! 📲",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "Can I change my registered phone number?",
+      "answer": "Yes, you can update your phone number:\n\n📞 **Process:**\n1. Go to Profile Settings\n2. Select 'Change Phone Number'\n3. Enter new number\n4. Verify with OTP\n5. Confirm the change\n\n⚠️ **Note:** This may require re-verification of your account for security purposes.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is KYC and why is it required?",
+      "answer": "KYC (Know Your Customer) is our verification process:\n\n🔒 **Purpose:**\n• Ensure platform security\n• Comply with regulations\n• Protect all users\n• Prevent fraud\n\n📋 **KYC Levels:**\n• Level 1: Basic verification\n• Level 2: Enhanced verification\n• Level 3: Full verification\n\n✅ **Benefits:**\n• Higher transaction limits\n• Access to all features\n• Enhanced security\n• Trust badge on profile",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Services & Booking": [
+    {
+      "question": "What kind of services does AAAO GO offer?",
+      "answer": "AAAO GO offers a wide range of on-road and on-demand services like car recovery, cab rides, car repairs, tyre services, car unlocking, car wash, packers & movers, helpers, tourism, and showrooms.",
+      "roles_allowed": [
+        "public",
+        "member",
+        "driver",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "How do I book a service?",
+      "answer": "Booking is simple! 📱\n\n**Steps:**\n1. Open AAAO GO app\n2. Select service category\n3. Choose specific service\n4. Enter pickup/service location\n5. Select date & time\n6. Choose service provider\n7. Confirm booking & payment\n\nYou'll get instant confirmation! ✅",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I book a helper for loading, unloading, or shifting?",
+      "answer": "Yes, you can request a Helper through AAAO GO for loading/unloading, minor fixing, and packing tasks, especially when shifting homes or offices.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Do you provide minor fixing helpers for car passing or quick repairs?",
+      "answer": "Yes, AAAO GO offers minor fixing assistants, especially helpful during car passing processes or roadside troubleshooting.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Who are AAAO GO 'Pink Captains'?",
+      "answer": "Pink Captains are specially onboarded female drivers focused on women's safety and privacy. They are trained to offer secure rides for females, families, and other permitted users.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can a male user book a Pink Captain even if there is no female passenger with him?",
+      "answer": "🟢 Yes, he can. The system does not block male users from booking Pink Captains. However, the final ride acceptance depends on the Pink Captain's personal filter settings. Each Pink Captain can set her own ride preferences with these filters: ✅ No Male Companion (she avoids rides with males only) ✅ Male Without Female (she allows rides with solo male riders) ✅ Family with Guardian (only rides with female family members or accompanied by guardian). So, if any nearby Pink Captain has allowed bookings with 'Male Without Female', and she receives the offer — she may choose to accept and start the ride. If none of the Pink Captains nearby allow that filter, the system will either: Offer a regular Captain (non-Pink), or Inform the user that no matching Pink Captain is currently available.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I track my service live?",
+      "answer": "Yes, all services have GPS-enabled live tracking so you can follow the Captain or helper in real time.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What if my booked Captain is late?",
+      "answer": "In case of delays, AAAO GO provides live tracking and in-app support. You can cancel or rebook without penalty if delays exceed a certain limit.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I book multiple services at once?",
+      "answer": "Yes, AAAO GO allows multi-service booking within the same order – for example, a ride with a helper for shifting.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Are all your services available 24/7?",
+      "answer": "Most services including rides, recovery, KeyAssist, and helpers are available 24/7, depending on local availability.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I cancel a booking?",
+      "answer": "Canceling a booking is easy:\n\n📱 **Steps:**\n1. Go to 'My Bookings'\n2. Select the booking to cancel\n3. Tap 'Cancel Booking'\n4. Choose cancellation reason\n5. Confirm cancellation\n\n💰 **Cancellation Policy:**\n• Free cancellation within 5 minutes\n• Minimal charges after 5 minutes\n• Full charges if service provider is en route\n\nRefunds are processed within 24-48 hours! ⏰",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is the pricing structure for services?",
+      "answer": "Our pricing is transparent and competitive:\n\n💰 **Ride Services:**\n• Base fare: 5-10 AED\n• Per km: 1.5-3 AED\n• Per minute: 0.5-1 AED\n• Surge pricing during peak hours\n\n🔧 **Service Categories:**\n• Car wash: 25-50 AED\n• Tyre services: 50-200 AED\n• Car repairs: Quote-based\n• Recovery: 100-300 AED\n\n🏠 **Home Services:**\n• Packers & movers: Hourly rates\n• Cleaning: 50-150 AED\n• Handyman: 75-200 AED\n\n📱 **Transparent Pricing:**\n• No hidden fees\n• Upfront estimates\n• Real-time fare calculation\n• Multiple payment options\n\nGet instant quotes in the app! 📲",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I track my service live?",
+      "answer": "Real-time tracking keeps you informed every step of the way:\n\n📍 **Live Tracking Features:**\n• GPS location of service provider\n• Estimated arrival time\n• Route optimization\n• Real-time updates\n\n📱 **In the App:**\n1. Go to 'Active Bookings'\n2. Select your current service\n3. View live map\n4. Get status updates\n\n🔔 **Notifications:**\n• Provider assigned\n• On the way\n• Arrived at location\n• Service started\n• Service completed\n\n📞 **Direct Communication:**\n• Call/message your provider\n• Share live location\n• Emergency contact options\n\nStay connected throughout your service! 🚀",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What if my booked service provider is late?",
+      "answer": "We understand your time is valuable:\n\n⏰ **If Your Provider is Late:**\n\n**1. Automatic Notifications**\n• Real-time delay alerts\n• Updated arrival times\n• Reason for delay\n\n**2. Compensation Options**\n• Service credits for delays\n• Priority booking next time\n• Partial refunds if applicable\n\n**3. Alternative Solutions**\n• Reassign to nearby provider\n• Reschedule at no extra cost\n• Cancel with full refund\n\n📞 **Immediate Support:**\n• Contact provider directly\n• Chat with customer support\n• Emergency reassignment\n\n💰 **Our Promise:**\n• Delays over 15 minutes: Compensation\n• No-show providers: Full refund\n• Priority support for affected users\n\nYour time matters to us! ⚡",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I schedule a service for later?",
+      "answer": "Scheduling future services is easy and convenient:\n\n📅 **Advance Booking:**\n\n**1. Select Service**\n• Choose your desired service\n• Enter service location\n• Add special requirements\n\n**2. Schedule Time**\n• Pick date (up to 30 days ahead)\n• Select preferred time slot\n• Choose specific provider (optional)\n\n**3. Confirm Booking**\n• Review details\n• Make payment\n• Get confirmation\n\n⏰ **Scheduling Options:**\n• Same day (2+ hours ahead)\n• Next day bookings\n• Weekly recurring services\n• Monthly maintenance schedules\n\n🔔 **Reminders:**\n• 24-hour advance notice\n• 2-hour before service\n• Provider assignment alert\n\nPlan ahead, stress less! 📋",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I request a specific service provider?",
+      "answer": "Yes! You can request your preferred service providers:\n\n⭐ **Preferred Provider Features:**\n\n**1. Favorite Providers**\n• Save providers you trust\n• Quick booking with favorites\n• Priority access to their services\n• Build long-term relationships\n\n**2. Provider Selection**\n• Browse available providers\n• Check ratings and reviews\n• View service history\n• Compare prices and availability\n\n**3. Booking Process**\n• Select 'Choose Provider'\n• Pick from favorites or browse\n• Check availability\n• Confirm booking\n\n💡 **Benefits:**\n• Consistent service quality\n• Familiar with your preferences\n• Faster service delivery\n• Better communication\n\n📝 **Note:** Specific provider requests may have longer wait times during peak hours.\n\nBuild your trusted service network! 🤝",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What services are available during emergencies?",
+      "answer": "AAAO GO provides comprehensive emergency services 24/7:\n\n🚨 **Emergency Services:**\n\n**🔑 KeyAssist (Car Unlocking)**\n• Locked out of your car\n• Lost or broken keys\n• 15-30 minute response time\n• Professional locksmith service\n\n**🚗 Car Recovery**\n• Vehicle breakdown\n• Accident recovery\n• Towing services\n• Roadside assistance\n\n**⚡ Quick Repairs**\n• Battery jump-start\n• Flat tire assistance\n• Minor mechanical fixes\n• Emergency fuel delivery\n\n**🆘 Emergency Features**\n• Panic button in app\n• GPS location sharing\n• Emergency contact alerts\n• 24/7 support hotline\n\n📞 **How to Access:**\n• Tap 'Emergency' in app\n• Call emergency hotline\n• Use panic button\n• GPS auto-location\n\nWe're here when you need us most! 🛡️",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I rate and review service providers?",
+      "answer": "Your feedback helps maintain service quality:\n\n⭐ **Rating System:**\n\n**1. After Service Completion**\n• Automatic rating prompt\n• 1-5 star rating scale\n• Multiple rating categories\n• Optional written review\n\n**2. Rating Categories**\n• Service quality\n• Timeliness\n• Professionalism\n• Communication\n• Value for money\n\n**3. Review Guidelines**\n• Be honest and fair\n• Provide constructive feedback\n• Mention specific details\n• Help other users decide\n\n🎯 **Impact of Reviews:**\n• Helps providers improve\n• Guides other users\n• Affects provider rankings\n• Builds trust in community\n\n🏆 **Recognition:**\n• Top-rated providers get badges\n• Featured in recommendations\n• Priority in search results\n• Special incentives\n\nYour voice shapes our community! 💬",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Wallet & Payments": [
+    {
+      "question": "How do I add money to my wallet?",
+      "answer": "Adding money is easy! 💳\n\n**Methods:**\n• Credit/Debit Cards\n• Bank Transfer\n• Digital Wallets (Apple Pay, Google Pay)\n• Cash at partner locations\n\n**Steps:**\n1. Go to 'My Wallet'\n2. Tap 'Add Money'\n3. Choose amount & payment method\n4. Complete transaction\n\nFunds reflect instantly! ⚡",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is my current wallet balance?",
+      "answer": "To check your wallet balance:\n\n💰 **Quick Check:**\n• Open AAAO GO app\n• Tap 'My Wallet' on home screen\n• View current balance\n\n📊 **Detailed View:**\n• Transaction history\n• Pending amounts\n• Earnings breakdown\n\nYour balance updates in real-time! 🔄",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I withdraw money from my wallet?",
+      "answer": "Withdrawing funds is simple:\n\n🏦 **Withdrawal Options:**\n• Bank transfer (1-2 business days)\n• Instant transfer (small fee applies)\n• Cash pickup at partner locations\n\n**Steps:**\n1. Go to 'My Wallet'\n2. Tap 'Withdraw'\n3. Enter amount\n4. Choose withdrawal method\n5. Confirm transaction\n\n💡 **Minimum withdrawal:** 50 AED",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept multiple payment options:\n\n💳 **Cards:**\n• Visa, Mastercard, American Express\n• Local bank cards\n\n📱 **Digital Wallets:**\n• Apple Pay, Google Pay\n• Samsung Pay\n\n🏦 **Bank Transfer:**\n• Direct bank transfer\n• Online banking\n\n💰 **Cash:**\n• Cash on delivery (selected services)\n• Partner location top-ups",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Are there any transaction fees?",
+      "answer": "Our fee structure is transparent:\n\n💳 **Wallet Top-up:**\n• Credit/Debit cards: No fees\n• Bank transfer: No fees\n• Digital wallets: No fees\n\n🏦 **Withdrawals:**\n• Standard transfer: No fees\n• Instant transfer: 2-5 AED\n• Cash pickup: 5-10 AED\n\n📱 **Service Bookings:**\n• Wallet payments: No extra fees\n• Card payments: Standard processing\n\nWe keep fees minimal! 💰",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Referrals & Earnings": [
+    {
+      "question": "How does the referral system work?",
+      "answer": "Earn with every referral! 🎯\n\n**How it Works:**\n1. Share your unique referral code\n2. Friend downloads & registers\n3. They complete first booking\n4. You both earn rewards!\n\n**Earnings:**\n• Level 1: Direct referrals\n• Level 2-4: Multi-level bonuses\n• Monthly team bonuses\n• Special achievement rewards\n\nStart sharing and earning today! 💰",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Where can I find my referral code?",
+      "answer": "Finding your referral code:\n\n📱 **In the App:**\n1. Go to 'Profile'\n2. Tap 'Referrals'\n3. Copy your unique code\n4. Share via social media, WhatsApp, or SMS\n\n🔗 **Your Referral Link:**\nEach user gets a personalized link that tracks referrals automatically.\n\n💡 **Pro Tip:** Share your success story along with the code for better results!",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How much can I earn from referrals?",
+      "answer": "Referral earnings vary by level:\n\n💰 **Direct Referrals (Level 1):**\n• 10-50 AED per successful referral\n• Bonus for active referrals\n\n🎯 **Multi-Level Bonuses:**\n• Level 2: 5-25 AED\n• Level 3: 2-15 AED\n• Level 4: 1-10 AED\n\n🏆 **Special Bonuses:**\n• Monthly team performance\n• Achievement milestones\n• Seasonal promotions\n\nEarnings depend on activity and performance! 📈",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "When do I receive referral payments?",
+      "answer": "Referral payments are processed:\n\n⏰ **Timing:**\n• Weekly payouts (every Friday)\n• Monthly bonuses (1st of each month)\n• Instant rewards for special promotions\n\n✅ **Requirements:**\n• Referred user completes verification\n• First successful booking/service\n• Minimum payout threshold met\n\n📊 **Track Earnings:**\nView pending and confirmed earnings in 'My Wallet' → 'Referral Earnings'",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is the MLM structure?",
+      "answer": "Our Multi-Level Marketing structure is designed for fair earnings:\n\n🏗️ **4-Level Structure:**\n• **Level 1:** Direct referrals (highest earnings)\n• **Level 2:** Referrals of your referrals\n• **Level 3:** Third-level connections\n• **Level 4:** Fourth-level connections\n\n💰 **Earning Distribution:**\n• Transparent percentage sharing\n• Performance-based bonuses\n• Team achievement rewards\n• Monthly leadership incentives\n\n📈 **Growth Benefits:**\n• Build passive income\n• Team development rewards\n• Leadership recognition\n• Long-term wealth building",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What are the different service categories available?",
+      "answer": "AAAO GO offers comprehensive services across multiple categories:\n\n🚗 **Transportation Services:**\n• Ride booking (cars, bikes)\n• Airport transfers\n• Intercity travel\n• Corporate transportation\n• Event transportation\n\n🔧 **Automotive Services:**\n• Car wash & detailing\n• Tyre services & replacement\n• Battery services\n• Oil change & maintenance\n• Car repairs & diagnostics\n• Vehicle recovery & towing\n• KeyAssist (car unlocking)\n\n🏠 **Home Services:**\n• Packers & movers\n• House cleaning\n• Handyman services\n• Appliance repair\n• Plumbing & electrical\n• Painting & renovation\n\n💼 **Business Services:**\n• Corporate accounts\n• Bulk bookings\n• Fleet management\n• Employee transportation\n\nAll services available 24/7 through our app! 📱",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I cancel a booking?",
+      "answer": "Cancelling your booking is simple and flexible:\n\n❌ **Cancellation Process:**\n\n**1. In the App:**\n• Go to 'My Bookings'\n• Select active booking\n• Tap 'Cancel Booking'\n• Choose cancellation reason\n• Confirm cancellation\n\n**2. Cancellation Policy:**\n• Free cancellation: Up to 5 minutes after booking\n• Partial charges: 5-15 minutes after booking\n• Full charges: After provider is assigned and en route\n\n**3. Emergency Cancellations:**\n• Medical emergencies: Full refund\n• Weather conditions: No charges\n• App technical issues: Full refund\n\n💰 **Refund Timeline:**\n• Wallet credits: Instant\n• Card refunds: 3-5 business days\n• Bank transfers: 5-7 business days\n\n📞 **Need Help?**\nContact support for special circumstances or disputes.\n\nWe understand plans change! 🔄",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What payment methods are accepted?",
+      "answer": "We offer multiple convenient payment options:\n\n💳 **Payment Methods:**\n\n**Digital Payments:**\n• Credit/Debit cards (Visa, Mastercard)\n• Digital wallets (Apple Pay, Google Pay)\n• Bank transfers\n• AAAO Wallet (prepaid)\n\n**Cash Payments:**\n• Cash on delivery/service\n• Pay to driver/service provider\n• Available for most services\n\n**Corporate Payments:**\n• Corporate accounts\n• Invoice billing\n• Bulk payment options\n• Monthly statements\n\n🔒 **Security Features:**\n• SSL encryption\n• Secure payment gateway\n• PCI DSS compliance\n• Fraud protection\n\n💰 **AAAO Wallet Benefits:**\n• Instant payments\n• Exclusive discounts\n• Cashback rewards\n• No transaction fees\n\nChoose what works best for you! 💸",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I contact customer support?",
+      "answer": "We're here to help 24/7 through multiple channels:\n\n📞 **Contact Methods:**\n\n**1. In-App Support:**\n• Live chat feature\n• Help & Support section\n• FAQ and guides\n• Submit ticket system\n\n**2. Phone Support:**\n• 24/7 hotline: +971-XXX-XXXX\n• Emergency line: Available\n• Multilingual support\n• Average wait time: <2 minutes\n\n**3. Digital Channels:**\n• Email: support@aaao.ae\n• WhatsApp: +971-XXX-XXXX\n• Social media: @AAAOGO\n• Website chat: aaao.ae\n\n**4. Emergency Support:**\n• Panic button in app\n• GPS location sharing\n• Immediate response team\n• Safety priority protocols\n\n⚡ **Response Times:**\n• Live chat: Instant\n• Phone: <2 minutes\n• Email: <2 hours\n• Emergency: <5 minutes\n\nWe're always here for you! 🤝",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I book services for someone else?",
+      "answer": "Yes! You can easily book services for family, friends, or colleagues:\n\n👥 **Booking for Others:**\n\n**1. Add Recipients:**\n• Save family member profiles\n• Add friend contacts\n• Corporate employee lists\n• Guest booking options\n\n**2. Booking Process:**\n• Select 'Book for Others'\n• Choose recipient from list\n• Enter their location\n• Add special instructions\n• Complete payment\n\n**3. Notification System:**\n• SMS to recipient\n• Service details shared\n• Live tracking access\n• Direct provider contact\n\n**4. Payment Options:**\n• Pay from your account\n• Corporate billing\n• Split payment options\n• Recipient pays on arrival\n\n💼 **Corporate Features:**\n• Employee transportation\n• Bulk bookings\n• Monthly billing\n• Usage reports\n\nCare for others with AAAO GO! ❤️",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What are the app's accessibility features?",
+      "answer": "AAAO GO is designed to be accessible for everyone:\n\n♿ **Accessibility Features:**\n\n**Visual Accessibility:**\n• Large text options\n• High contrast mode\n• Voice-over support\n• Screen reader compatibility\n• Color-blind friendly design\n\n**Audio Features:**\n• Voice commands\n• Audio notifications\n• Text-to-speech\n• Sound alerts\n• Vibration feedback\n\n**Motor Accessibility:**\n• One-handed operation\n• Voice booking\n• Simplified navigation\n• Large touch targets\n• Gesture alternatives\n\n**Language Support:**\n• Multiple languages\n• Right-to-left text\n• Local dialects\n• Translation features\n\n🚗 **Vehicle Accessibility:**\n• Wheelchair accessible vehicles\n• Special assistance requests\n• Medical equipment transport\n• Trained drivers available\n\nInclusive mobility for all! 🌟",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Driver & Service Provider": [
+    {
+      "question": "How do I become a driver on AAAO GO?",
+      "answer": "Join our driver community! 🚗\n\n**Requirements:**\n• Valid UAE driving license\n• Vehicle registration & insurance\n• Clean driving record\n• Emirates ID\n• Age 21+ years\n\n**Application Process:**\n1. Download AAAO GO app\n2. Select 'Become a Driver'\n3. Upload required documents\n4. Complete background check\n5. Attend orientation session\n6. Start earning!\n\nApproval takes 3-5 business days. 📋",
+      "roles_allowed": [
+        "public",
+        "driver",
+        "customer"
+      ]
+    },
+    {
+      "question": "What are the vehicle requirements for drivers?",
+      "answer": "Vehicle requirements for AAAO GO drivers:\n\n🚗 **General Requirements:**\n• Model year 2015 or newer\n• 4-door sedan/SUV\n• Valid registration & insurance\n• Regular maintenance records\n\n🔧 **Condition Standards:**\n• Clean interior & exterior\n• Working AC & safety features\n• No major damages\n• Regular inspection passed\n\n📱 **Technology:**\n• Smartphone with GPS\n• Reliable internet connection\n\nWe maintain high standards for passenger safety! ✅",
+      "roles_allowed": [
+        "public",
+        "driver",
+        "customer"
+      ]
+    },
+    {
+      "question": "How much can drivers earn?",
+      "answer": "Driver earnings vary based on activity:\n\n💰 **Per Trip Earnings:**\n• Base fare + distance + time\n• Surge pricing during peak hours\n• Tips from satisfied customers\n\n📊 **Weekly Potential:**\n• Part-time (20 hours): 800-1,500 AED\n• Full-time (40+ hours): 2,000-4,000 AED\n• Peak hours bonus: +20-50%\n\n🎯 **Additional Income:**\n• Referral bonuses\n• Performance incentives\n• Weekly/monthly targets\n\nEarnings depend on hours worked and customer ratings! 📈",
+      "roles_allowed": [
+        "driver"
+      ]
+    },
+    {
+      "question": "How do service providers get verified?",
+      "answer": "All service providers go through KYC, training, and approval before being allowed on AAAO GO. Ratings, reviews, and background checks are part of the process.",
+      "roles_allowed": [
+        "public",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "What services can I offer as a service provider?",
+      "answer": "Service providers can offer various services:\n\n🔧 **Automotive:**\n• Car repairs & maintenance\n• Tyre services\n• Car wash & detailing\n• Recovery services\n\n🏠 **Home Services:**\n• Packers & movers\n• Cleaning services\n• Handyman services\n• Appliance repair\n\n🚨 **Emergency:**\n• Car unlocking\n• Roadside assistance\n• Emergency repairs\n\n📋 **Requirements:**\n• Professional certification\n• Trade license\n• Insurance coverage\n• Quality equipment",
+      "roles_allowed": [
+        "public",
+        "service_provider",
+        "customer"
+      ]
+    },
+    {
+      "question": "How do I set my availability as a driver?",
+      "answer": "Managing your availability is flexible:\n\n📱 **In the App:**\n1. Open driver dashboard\n2. Toggle 'Available/Offline'\n3. Set preferred working hours\n4. Choose service areas\n\n⏰ **Availability Options:**\n• Go online/offline anytime\n• Set scheduled availability\n• Choose peak hour preferences\n• Select service types\n\n🎯 **Optimization Tips:**\n• Work during peak hours for higher earnings\n• Stay in high-demand areas\n• Maintain good ratings\n• Accept rides promptly",
+      "roles_allowed": [
+        "driver"
+      ]
+    },
+    {
+      "question": "How do I update my vehicle documents?",
+      "answer": "Keeping your vehicle documents current is essential:\n\n📄 **Required Documents:**\n\n**Vehicle Registration:**\n• Valid registration certificate\n• Insurance policy\n• Emission test certificate\n• Road tax receipt\n\n**Driver Documents:**\n• Valid driving license\n• Emirates ID\n• Medical fitness certificate\n• NOC (if applicable)\n\n**Update Process:**\n1. Go to 'Driver Profile'\n2. Select 'Documents'\n3. Choose document to update\n4. Upload clear photos\n5. Submit for verification\n\n⏰ **Verification Timeline:**\n• Standard documents: 24-48 hours\n• Complex cases: 3-5 business days\n• Urgent requests: Same day (premium)\n\n🔔 **Renewal Reminders:**\n• 30-day advance notifications\n• Email and SMS alerts\n• In-app reminders\n• Grace period warnings\n\nStay compliant, stay active! ✅",
+      "roles_allowed": [
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What are the driver performance metrics?",
+      "answer": "Track your performance with key metrics:\n\n⭐ **Rating System:**\n• Customer ratings (1-5 stars)\n• Target: 4.7+ average\n• Weekly performance reviews\n• Improvement suggestions\n\n📊 **Key Metrics:**\n• Acceptance rate (target: 80%+)\n• Cancellation rate (keep below 5%)\n• Completion rate (target: 95%+)\n• Response time (under 2 minutes)\n\n🏆 **Performance Levels:**\n• Bronze: Basic benefits\n• Silver: Priority bookings\n• Gold: Premium earnings\n• Platinum: VIP status\n\n💰 **Performance Rewards:**\n• Higher earnings for top performers\n• Bonus incentives\n• Recognition programs\n• Exclusive opportunities\n\n📈 **Improvement Tips:**\n• Maintain vehicle cleanliness\n• Be punctual and professional\n• Communicate effectively\n• Follow safety protocols\n\nExcellence is rewarded! 🌟",
+      "roles_allowed": [
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I handle customer complaints as a driver?",
+      "answer": "Professional complaint handling builds trust and reputation:\n\n🤝 **Complaint Resolution Process:**\n\n**1. Listen Actively:**\n• Let customer explain fully\n• Show empathy and understanding\n• Avoid defensive responses\n• Take notes if necessary\n\n**2. Immediate Actions:**\n• Apologize sincerely\n• Acknowledge the issue\n• Offer immediate solutions\n• Document the incident\n\n**3. Resolution Steps:**\n• Contact AAAO support if needed\n• Follow company policies\n• Provide compensation if authorized\n• Follow up with customer\n\n**4. Prevention Measures:**\n• Learn from feedback\n• Improve service quality\n• Update procedures\n• Share learnings with team\n\n📱 **Support Tools:**\n• In-app complaint system\n• Direct support hotline\n• Escalation procedures\n• Resolution tracking\n\n🏆 **Benefits of Good Handling:**\n• Higher ratings\n• Customer loyalty\n• More bookings\n• Professional reputation\n\nTurn complaints into opportunities! 💪",
+      "roles_allowed": [
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What insurance coverage is provided for drivers?",
+      "answer": "Comprehensive insurance protection for peace of mind:\n\n🛡️ **Insurance Coverage:**\n\n**Vehicle Insurance:**\n• Comprehensive coverage\n• Third-party liability\n• Passenger protection\n• Property damage coverage\n• Theft and vandalism\n\n**Personal Insurance:**\n• Driver accident coverage\n• Medical expense coverage\n• Disability benefits\n• Life insurance (optional)\n• Income protection\n\n**Service Coverage:**\n• Professional liability\n• Equipment protection\n• Customer property coverage\n• Business interruption\n• Legal expense coverage\n\n**Claims Process:**\n1. Report incident immediately\n2. Document with photos\n3. Contact insurance hotline\n4. Submit required documents\n5. Follow up on claim status\n\n📞 **Emergency Support:**\n• 24/7 claims hotline\n• Roadside assistance\n• Emergency vehicle replacement\n• Legal support services\n\n💰 **Premium Benefits:**\n• AAAO covers basic premiums\n• Discounted rates for drivers\n• No-claim bonuses\n• Group insurance benefits\n\nDrive with confidence! 🚗",
+      "roles_allowed": [
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I optimize my earnings as a driver?",
+      "answer": "Maximize your income with smart strategies:\n\n💰 **Earning Optimization Tips:**\n\n**Peak Hour Strategy:**\n• Work during rush hours (7-9 AM, 5-8 PM)\n• Weekend evening shifts\n• Holiday and event periods\n• Airport pickup times\n• Weather-dependent demand\n\n**Location Intelligence:**\n• Position near business districts\n• Stay close to hotels and malls\n• Monitor event venues\n• Use heat map features\n• Learn customer patterns\n\n**Service Excellence:**\n• Maintain 4.8+ rating\n• Provide excellent customer service\n• Keep vehicle clean and comfortable\n• Offer amenities (water, chargers)\n• Be punctual and professional\n\n**Bonus Opportunities:**\n• Complete daily targets\n• Participate in promotions\n• Refer new drivers\n• Maintain high acceptance rate\n• Achieve weekly milestones\n\n📊 **Performance Tracking:**\n• Monitor daily earnings\n• Track peak performance times\n• Analyze customer feedback\n• Set weekly targets\n• Review monthly reports\n\nWork smart, earn more! 📈",
+      "roles_allowed": [
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What training programs are available for service providers?",
+      "answer": "Comprehensive training for professional excellence:\n\n🎓 **Training Programs:**\n\n**Onboarding Training:**\n• Platform orientation\n• Service standards\n• Safety protocols\n• Customer service skills\n• App usage training\n\n**Skill Development:**\n• Technical service training\n• Communication skills\n• Problem-solving techniques\n• Time management\n• Quality assurance\n\n**Specialized Training:**\n• Automotive services\n• Home services\n• Emergency response\n• First aid certification\n• Equipment handling\n\n**Ongoing Education:**\n• Monthly workshops\n• Online courses\n• Peer learning sessions\n• Industry updates\n• Best practice sharing\n\n**Certification Programs:**\n• Service excellence certification\n• Safety compliance training\n• Leadership development\n• Trainer certification\n• Quality auditor training\n\n🏆 **Benefits:**\n• Higher service ratings\n• Increased earning potential\n• Career advancement\n• Recognition programs\n• Professional development\n\nInvest in yourself, grow with AAAO! 🌱",
+      "roles_allowed": [
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I handle payment disputes as a service provider?",
+      "answer": "Resolve payment issues professionally:\n\n💰 **Payment Dispute Process:**\n\n**1. Immediate Steps:**\n• Document the service provided\n• Take photos/videos as evidence\n• Note customer concerns\n• Contact AAAO support\n\n**2. Resolution Process:**\n• Submit dispute through app\n• Provide supporting evidence\n• Await investigation results\n• Follow recommended actions\n\n**3. Prevention Measures:**\n• Confirm service details upfront\n• Communicate clearly with customers\n• Document work progress\n• Get customer approval before extras\n\n**4. Support Available:**\n• 24/7 dispute resolution team\n• Mediation services\n• Legal support if needed\n• Fair investigation process\n\n📋 **Required Documentation:**\n• Service completion photos\n• Customer communication records\n• Time stamps and GPS data\n• Any additional evidence\n\n⚡ **Resolution Timeline:**\n• Initial review: 24-48 hours\n• Investigation: 3-5 business days\n• Final decision: Within 7 days\n• Payment release: 1-2 days after resolution\n\nFair resolution for all! ⚖️",
+      "roles_allowed": [
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What are the quality standards for service providers?",
+      "answer": "Maintain excellence with our quality standards:\n\n⭐ **Service Quality Standards:**\n\n**Professional Appearance:**\n• Clean, professional attire\n• Proper identification display\n• Well-maintained equipment\n• Branded uniforms (provided)\n\n**Service Delivery:**\n• Punctuality (arrive within time window)\n• Clear communication\n• Quality workmanship\n• Clean work area after completion\n• Customer satisfaction focus\n\n**Technical Standards:**\n• Proper tools and equipment\n• Safety protocol compliance\n• Industry best practices\n• Continuous skill updates\n• Quality control checks\n\n**Customer Interaction:**\n• Respectful communication\n• Professional behavior\n• Problem-solving attitude\n• Transparency in pricing\n• Follow-up service\n\n📊 **Quality Monitoring:**\n• Customer feedback reviews\n• Random quality audits\n• Performance metrics tracking\n• Continuous improvement programs\n• Recognition for excellence\n\n🏆 **Quality Rewards:**\n• Higher visibility in app\n• Premium service badges\n• Increased earning opportunities\n• Customer preference priority\n• Annual excellence awards\n\nExcellence is our standard! 🌟",
+      "roles_allowed": [
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "App Features & Navigation": [
+    {
+      "question": "How do I navigate the AAAO GO app?",
+      "answer": "The app is designed for easy navigation:\n\n🏠 **Home Screen:**\n• Quick service access\n• Recent bookings\n• Wallet balance\n• Notifications\n\n📱 **Main Sections:**\n• Services (book rides/services)\n• My Bookings (track orders)\n• Wallet (payments & earnings)\n• Profile (account settings)\n• Support (help & contact)\n\n💡 **Pro Tips:**\n• Use search for quick access\n• Enable notifications for updates\n• Save favorite locations",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I update my profile information?",
+      "answer": "Updating your profile is easy:\n\n👤 **Steps:**\n1. Go to 'Profile' section\n2. Tap 'Edit Profile'\n3. Update desired information\n4. Save changes\n\n📝 **Editable Fields:**\n• Name & contact details\n• Profile picture\n• Address information\n• Emergency contacts\n• Preferences\n\n⚠️ **Note:** Some changes may require verification (phone, email, documents).",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I enable notifications?",
+      "answer": "Stay updated with notifications:\n\n🔔 **Enable Notifications:**\n1. Go to 'Settings'\n2. Tap 'Notifications'\n3. Toggle desired options\n4. Allow app permissions\n\n📲 **Notification Types:**\n• Booking confirmations\n• Driver/service provider updates\n• Payment confirmations\n• Promotional offers\n• System updates\n\n💡 **Recommended:** Keep booking and payment notifications enabled for best experience.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I contact customer support?",
+      "answer": "Multiple ways to reach our support team:\n\n📞 **Contact Options:**\n• In-app chat (24/7)\n• Phone: +971-XXX-XXXX\n• Email: support@aaaogo.com\n• WhatsApp: +971-XXX-XXXX\n\n🆘 **Emergency Support:**\n• Emergency button in app\n• 24/7 hotline\n• Live location sharing\n\n📝 **Before Contacting:**\n• Check FAQ section\n• Note your booking ID\n• Describe the issue clearly\n\nWe're here to help! 🤝",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I save favorite locations?",
+      "answer": "Save frequently used locations for quick access:\n\n📍 **Adding Favorites:**\n1. Go to 'Profile' → 'Saved Places'\n2. Tap 'Add New Location'\n3. Enter address or use GPS\n4. Give it a custom name\n5. Save the location\n\n🏠 **Quick Options:**\n• Home address\n• Work address\n• Frequently visited places\n• Emergency locations\n\n⚡ **Benefits:**\n• Faster booking process\n• One-tap address selection\n• Accurate location sharing\n• Time-saving convenience",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Safety & Security": [
+    {
+      "question": "How does AAAO GO ensure user safety?",
+      "answer": "Your safety is our top priority! 🛡️\n\n**Safety Features:**\n• Real-time GPS tracking\n• Driver background checks\n• In-app emergency button\n• 24/7 support hotline\n• Ride sharing with contacts\n• Photo verification\n\n**For Women:**\n• Pink Captains (female drivers)\n• Women-only ride options\n• Enhanced safety protocols\n\n**Emergency Features:**\n• Panic button\n• Live location sharing\n• Emergency contacts notification\n\nWe're committed to your safety! 🚨",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What should I do in case of an emergency?",
+      "answer": "In case of emergency:\n\n🚨 **Immediate Actions:**\n1. Press the emergency button in app\n2. Call local emergency services (999)\n3. Contact AAAO GO support\n4. Share live location with trusted contacts\n\n📱 **App Features:**\n• Emergency button (sends alert)\n• Live location sharing\n• Direct call to support\n• Automatic contact notification\n\n🆘 **24/7 Support:**\n• Emergency hotline: +971-XXX-XXXX\n• In-app emergency chat\n• Immediate response team\n\nYour safety is our priority! 🛡️",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How are drivers and service providers verified?",
+      "answer": "Comprehensive verification process:\n\n✅ **Background Checks:**\n• Criminal record verification\n• Driving history review\n• Employment verification\n• Reference checks\n\n📋 **Document Verification:**\n• Emirates ID authentication\n• License validation\n• Insurance verification\n• Vehicle inspection\n\n🎓 **Training & Certification:**\n• Safety protocols training\n• Customer service training\n• Platform usage training\n• Regular performance reviews\n\n🔄 **Ongoing Monitoring:**\n• Regular re-verification\n• Performance tracking\n• Customer feedback review",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I report a safety concern?",
+      "answer": "Report safety issues immediately:\n\n🚨 **During a Trip:**\n• Press emergency button\n• Call support hotline\n• Share live location\n• Contact emergency services if needed\n\n📱 **After a Trip:**\n1. Go to 'My Bookings'\n2. Select the trip\n3. Tap 'Report Safety Issue'\n4. Provide detailed description\n5. Submit evidence if available\n\n⚡ **Response Time:**\n• Emergency issues: Immediate\n• Safety concerns: Within 1 hour\n• Follow-up investigation\n• Action taken against violators\n\nWe take all safety reports seriously! 🛡️",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Troubleshooting & Support": [
+    {
+      "question": "What should I do if I'm not satisfied with a service?",
+      "answer": "You can raise a ticket via the support section. Your concern will be reviewed, and action will be taken accordingly including refund, rating review, or banning of the provider.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I report a problem with my booking?",
+      "answer": "Report booking issues easily:\n\n📝 **Steps:**\n1. Go to 'My Bookings'\n2. Select the problematic booking\n3. Tap 'Report Issue'\n4. Choose issue category\n5. Provide details & evidence\n6. Submit report\n\n🔍 **Issue Categories:**\n• Service quality problems\n• Payment issues\n• Driver/provider behavior\n• App technical issues\n• Safety concerns\n\n⏰ **Response Time:**\n• Urgent issues: Within 1 hour\n• General issues: Within 24 hours\n• Follow-up until resolved",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Why is my payment failing?",
+      "answer": "Common payment issues and solutions:\n\n💳 **Card Issues:**\n• Check card expiry date\n• Verify sufficient balance\n• Ensure international transactions enabled\n• Try different card\n\n📱 **App Issues:**\n• Update to latest app version\n• Clear app cache\n• Restart the app\n• Check internet connection\n\n🏦 **Bank Issues:**\n• Contact your bank\n• Check daily/monthly limits\n• Verify card is active\n\n💡 **Alternative:** Use wallet balance or different payment method.",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I reset my password?",
+      "answer": "Reset your password easily:\n\n🔐 **Steps:**\n1. Open AAAO GO app\n2. Tap 'Forgot Password'\n3. Enter registered phone/email\n4. Receive OTP/reset link\n5. Enter new password\n6. Confirm changes\n\n📱 **Alternative Method:**\n• Go to Profile → Settings\n• Select 'Change Password'\n• Enter current & new password\n\n💡 **Password Tips:**\n• Use 8+ characters\n• Include numbers & symbols\n• Avoid common passwords\n• Don't share with others",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Why is my app running slowly?",
+      "answer": "Improve app performance with these steps:\n\n📱 **Quick Fixes:**\n• Close and restart the app\n• Check internet connection\n• Clear app cache\n• Update to latest version\n\n🔧 **Advanced Solutions:**\n• Restart your device\n• Free up storage space\n• Check for system updates\n• Reinstall the app if needed\n\n📊 **Performance Tips:**\n• Use Wi-Fi when available\n• Close background apps\n• Keep app updated\n• Maintain device storage\n\nStill having issues? Contact our support team! 🤝",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How do I update the app?",
+      "answer": "Keep your app updated for the best experience:\n\n📱 **Auto-Update (Recommended):**\n• Enable auto-updates in app store\n• Updates install automatically\n• Always have latest features\n\n🔄 **Manual Update:**\n1. Open App Store/Play Store\n2. Search for 'AAAO GO'\n3. Tap 'Update' if available\n4. Wait for installation\n\n✨ **Update Benefits:**\n• New features & improvements\n• Bug fixes & stability\n• Enhanced security\n• Better performance\n\nWe recommend keeping auto-updates enabled! 🚀",
+      "roles_allowed": [
+        "member",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Call to Action & Thank You": {
+    "description": "Grateful, empowering, and energizing closing messages that inspire action and community building",
+    "questions": [
+      {
+        "question": "How can I become part of the AAAO Go movement?",
+        "answer": "Welcome to the beginning of our legacy, {username}! Whether you're a dreamer, doer, driver, or visionary – there's a place for you in our system. Share the app with your network via your referral link, start earning with honesty & purpose, help people in need by supporting local services, and grow with your team, your city, and your story. Together we are AAAO!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What does AAAO Go represent beyond just an app?",
+        "answer": "Beautiful question, {username}! AAAO Go isn't just an app – it's a movement, it's a mission, it's our shared vision for the future. AAAO means 'I Am, You Are, We All Are AAAO!' We're building something bigger than ourselves, creating opportunities and changing lives one ride, one service, one connection at a time.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "How do I start my journey with AAAO Go today?",
+        "answer": "Your journey starts now, {username}! Download the app, complete your registration, explore the services, and begin earning. Share your referral link with friends and family, and watch your network grow. Remember, every great journey begins with a single step – take yours today with AAAO Go!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What's the vision behind AAAO Go's community?",
+        "answer": "Thank you for asking, {username}! Our vision is simple yet powerful: to create a community where everyone wins. We're building a platform where your success contributes to others' success, where helping your neighbor helps you grow, and where technology serves humanity. Together, we're not just users – we're family, we're AAAO!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "How can I help spread the AAAO Go mission?",
+        "answer": "Your enthusiasm means everything, {username}! Share your referral link with your network, tell your story of success with AAAO Go, support local service providers on the platform, and help new members get started. Every person you introduce to AAAO Go becomes part of our growing family. Together, we're building something extraordinary!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What makes AAAO Go different from other platforms?",
+        "answer": "Great question, {username}! AAAO Go is built on the foundation of 'I Am, You Are, We All Are AAAO!' We're not just a service platform – we're a community-driven ecosystem where everyone's success matters. With our unique reward systems, transparent earning structure, and genuine care for our members, we're creating a movement that changes lives, not just provides services.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "How do I stay connected with the AAAO Go community?",
+        "answer": "Stay connected with us, {username}! Join our weekly webinars, participate in community challenges, follow our leaderboards, and engage with fellow members. Check the app regularly for updates, new features, and community events. Remember, you're not just using AAAO Go – you're part of the AAAO family!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What's the ultimate goal of AAAO Go?",
+        "answer": "The ultimate goal, {username}, is to create a world where technology serves humanity, where everyone has access to opportunities, and where success is shared, not hoarded. We're building a legacy that will impact generations – a platform where 'I Am, You Are, We All Are AAAO!' isn't just a slogan, but a way of life. Thank you for being part of this incredible journey!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      }
+    ]
+  },
+  "Income Examples & Motivation with Real Math": [
+    {
+      "question": "Can you show me real income examples to understand my earning potential?",
+      "answer": "Numbers don't lie — let's see how your efforts turn into actual income! 📊\n\nThese examples help you visualize your journey from Day 1 to real rewards. We'll keep it simple so you can stay focused and motivated.\n\n**Example 1: Starter-Level Income**\n- Daily rides: 5-8 rides\n- Weekly earnings: 800-1,200 AED\n- Monthly potential: 3,200-4,800 AED\n\n**Example 2: Active Driver**\n- Daily rides: 12-15 rides\n- Weekly earnings: 1,800-2,500 AED\n- Monthly potential: 7,200-10,000 AED\n\n**Example 3: Team Leader**\n- Personal rides + team bonuses\n- Weekly earnings: 3,000-5,000 AED\n- Monthly potential: 12,000-20,000+ AED\n\nRemember, these are examples based on active participation and smart effort! 🚀",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is DDR – Dream Dividend Rewards?",
+      "answer": "Earn from your active team and network performance daily! 📌\n\nYou earn daily based on the total working volume of your team. Higher volume = Bigger daily dividends.\n\n**For example:**\n- Small team (5-10 active members): 50-150 AED daily\n- Medium team (20-50 active members): 200-500 AED daily\n- Large team (100+ active members): 1,000+ AED daily\n\nThe beauty of DDR is that it grows as your team grows. Every active member in your network contributes to your daily dividend! 📈",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is CRR – Championship Rank Rewards?",
+      "answer": "This reward celebrates your rank promotions! 🎖️\n\nClimb the ladder of success and unlock one-time bonuses. When you hit a new rank milestone, you get a Rank Achievement Bonus — directly in your Wallet.\n\n**Example:**\n- Bronze to Silver: 500 AED bonus\n- Silver to Gold: 1,500 AED bonus\n- Gold to Platinum: 5,000 AED bonus\n- Platinum to Diamond: 15,000 AED bonus\n\nStay ranked = Additional monthly bonus stability! 🔥\nIt grows higher with each rank milestone.",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is BBR – Bonus Booster Rewards?",
+      "answer": "BBR is your fast action booster — earn extra rewards for daily activity, performance streaks, and helping your team win! 🚀\n\n**Example:**\nYou can unlock a daily boost of up to 300 AED or even weekly bonuses of 1,000+ AED for:\n- Completing daily/weekly rides targets\n- Special power boosters to multiply your effort 💰\n- Performance-based extra bonuses triggered when you or your team reach rapid growth targets 🧠\n\nGreat for go-getters who push hard!",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is HLR – Honorpay Loyalty Rewards?",
+      "answer": "Thanks you for staying loyal! 🤝\n\nWe reward loyalty and consistency. HLR stands for Honorpay Loyalty Rewards – a special bonus program by AAAO to honor our truly loyal members.\n\nOnce a member proves their loyalty through system-based criteria, they become eligible for HLR.\n\n**This reward includes:**\n- A Retirement Fund of 60,000 AED paid at the age of 55, or\n- Instant Tribute Assistance to the family in case of the member's passing before age 55\n\nIt's AAAO's heartfelt way of saying \"Thank you\" to those who stay committed and grow with us long-term. The longer you stay active, the bigger your loyalty bonus.",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What is the Regional Ambassador Reward?",
+      "answer": "Ambassadors represent AAAO GO in their country! 🌍\n\nBecome a leader in your region. If you are selected as a Regional Ambassador, you'll receive special fixed 0.4% monthly income + event and promo leadership perks based on national revenue.\n\n**Example:**\nIf national revenue is 1,000,000 AED monthly:\n- Your ambassador income: 4,000 AED monthly\n- Plus leadership bonuses and special perks\n\n🔓 It's more than a title — it's influence + earnings.\n\n📌 Track all bonuses inside your Wallet tab — with breakdowns, eligibility, and progress graphs.\n\nLet's keep growing together! 🚀",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I earn multiple rewards at the same time?",
+      "answer": "Absolutely! ✅\n\nYou can earn DDR and qualify for BBR + HLR + Rank Rewards — all together!\n\nThe more effort you put in, the more streams of income you unlock. Think of it as building multiple income rivers that flow into your wallet simultaneously! 💰\n\n**Example combination:**\n- DDR: 500 AED daily\n- BBR weekly bonus: 1,000 AED\n- Monthly rank bonus: 2,000 AED\n- HLR loyalty bonus: 500 AED monthly\n\nTotal potential: 17,500+ AED monthly from bonuses alone! 🎯",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "When are bonuses paid out?",
+      "answer": "Most bonuses are paid weekly or monthly, depending on the reward type! 📅\n\n**Payment Schedule:**\n- DDR: Daily calculations, weekly payouts\n- BBR: Weekly performance bonuses\n- CRR: Immediate upon rank achievement\n- HLR: Monthly loyalty rewards\n- Ambassador: Monthly fixed income\n\nYou'll get real-time tracking in your AAAO Wallet with detailed breakdowns and payment history! 💳",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Do I need a big team to earn bonuses?",
+      "answer": "Not always! 🎯\n\nSome rewards like BBR are performance-based and don't require huge teams — just smart effort and consistency.\n\nWith a small team, you can go for bigger next-level rewards like DDR, CRR, HLR, and Country Ambassador shares.\n\n**Start small, think big:**\n- Solo performance: BBR bonuses\n- Small team (5-10): DDR + rank progression\n- Medium team (20+): Multiple bonus streams\n- Large team (50+): Ambassador potential\n\nEvery journey starts with the first step! 🚀",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Is the bonus system safe and fair?",
+      "answer": "Yes! ✅\n\nThe system is fully automated, transparent, and fair. Your dashboard shows all activity, and bonuses are calculated based on real team results.\n\n**Transparency features:**\n- Real-time bonus tracking\n- Detailed calculation breakdowns\n- Performance metrics visibility\n- Fair distribution algorithms\n- Secure payment processing\n\nNo hidden fees, no surprises — just honest rewards for honest work! 🤝",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What's the highest monthly income someone can earn with bonuses?",
+      "answer": "Depending on your leadership, team growth, and bonuses combined, many can cross 10,000–50,000+ AED/month easily within months! 💰\n\nSome top performers are even targeting 6-figure monthly income soon.\n\n**Income Potential Breakdown:**\n- Active Driver: 5,000-15,000 AED/month\n- Team Leader: 15,000-35,000 AED/month\n- Regional Leader: 35,000-75,000 AED/month\n- Ambassador Level: 75,000+ AED/month\n\nRemember, these are achievable with dedication, smart strategy, and consistent effort. Your potential is unlimited! 🚀\n\nHello {username}, the sky's the limit with AAAO GO! 🌟",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Team & Community Growth Earnings": [
+    {
+      "question": "How can I earn by growing my team?",
+      "answer": "Hi {username}! 👋\n\nLet's explore how your team turns into power — and how that power earns you more! 💪\n\nThe more your community grows, the bigger your passive income becomes. Here's how it works:\n\nSimple! As more people join under you and actively participate, your rank and earnings grow. You're rewarded for your leadership and community strength.\n\n**Key Benefits:**\n- Passive income from team activity\n- Leadership bonuses and recognition\n- Growing network = Growing earnings\n- Real-time tracking and rewards\n\nYour success creates success for others! 🚀",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What are Ranks, and why are they important?",
+      "answer": "Ranks represent your leadership progress! 🎖️\n\nHigher rank = Higher bonuses and deeper level earnings. From Captain to Grand Master — each rank unlocks new income layers.\n\n**Rank Progression Benefits:**\n- Captain: Basic team bonuses\n- Leader: Enhanced earning levels\n- Regional Leader: Area-wide bonuses\n- Grand Master: Maximum earning potential\n\nEach rank milestone brings:\n- Increased bonus percentages\n- Access to exclusive programs\n- Leadership recognition\n- Higher passive income streams\n\nYour rank reflects your impact and determines your earning ceiling! 📈",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Can I see an example of how team earnings work?",
+      "answer": "Sure! Let me show you the power of exponential growth! 📊\n\n**Example Scenario:**\nImagine you introduced 10 people. Each of them brings 10 more — total 100. Then each of those brings 10 more = 10,000+ network members.\n\n**Earning Potential:** You can earn up to 10,000-90,000 AED/Month! 💰\n\n**Real Examples from AAAO GO:**\n\n**User: Ali Khan**\n- Team Size: 180 members\n- Monthly Team Earnings: AED 9,500\n- Rank: Regional Leader\n\n**User: Fatima Zafar**\n- Team Size: 320 members\n- Monthly Team Earnings: AED 16,800\n- Rank: Grand Master\n\nThe system highlights active Top 5 performers and their team growth, so you can monitor your own team's performance, ranks, and passive income month by month — all live inside the app! 📱",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Are there extra rewards for leaders?",
+      "answer": "Absolutely! 🌟\n\nOnce you hit higher ranks like Regional Leader or Grand Master, you unlock access to:\n\n**Leadership Bonuses:**\n- Monthly leadership stipends\n- Performance-based rewards\n- Team achievement bonuses\n- Special recognition programs\n\n**Exclusive Benefits:**\n- Priority support access\n- Advanced training programs\n- Leadership conferences\n- Mentorship opportunities\n\n**Recognition Programs:**\n- Leader of the Month awards\n- Annual leadership summits\n- Public recognition and certificates\n- Networking with top performers\n\nLeadership isn't just about earning more — it's about making a bigger impact! 🎯",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How is my team organized inside the app?",
+      "answer": "You'll see a full team tree inside the AAAO GO app! 🌳\n\n**Team Tree Features:**\n- Visual hierarchy of your entire network\n- Tap any member for detailed information:\n  - Name and contact details\n  - Sponsor information\n  - Current rank and progress\n  - Activity level and performance\n  - Individual earnings (where permitted)\n\n**Organization Benefits:**\n- Easy team management\n- Performance tracking\n- Communication tools\n- Support identification\n- Growth opportunities\n\n**Real-time Updates:**\n- Live activity status\n- Rank progressions\n- Team achievements\n- Performance metrics\n\nYour team tree is your command center for growth! 📈",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What if a team member stops working?",
+      "answer": "It's completely normal! 😊\n\n**Here's the smart approach:**\n- Focus on supporting your active members\n- You'll keep earning from active ones\n- You can always grow and recruit more\n- Quality over quantity always wins\n\n**Best Practices:**\n- Regular check-ins with team members\n- Provide ongoing support and training\n- Celebrate active members' achievements\n- Share success stories and motivation\n\n**Remember:**\n- Not everyone will be equally active\n- Focus energy on willing participants\n- Consistent growth beats temporary setbacks\n- Your leadership makes the difference\n\nBuilding a strong, active core team is better than having many inactive members! 💪",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "How does AAAO GO track my team earnings?",
+      "answer": "Your earnings update in real-time! ⚡\n\n**Tracking Features:**\n- Daily earning summaries\n- Weekly performance reports\n- Monthly comprehensive analysis\n- Real-time balance updates\n\n**Dashboard Sections:**\n- **Wallet:** Current balance and transactions\n- **Team Total Earnings:** Real-time balance and history (safety protected)\n- **Performance Metrics:** Activity and growth tracking\n- **Bonus Breakdown:** Detailed earning sources\n\n**Real-time Benefits:**\n- Instant earning notifications\n- Live team performance monitoring\n- Transparent calculation methods\n- Historical data access\n\n**Security Note:**\nFor safety and privacy, detailed earning histories are protected, but you'll always see your current status and recent activity! 🔒",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Is there a maximum team size?",
+      "answer": "No limits! 🚀\n\nThe bigger your network, the more earning potential you unlock. Just keep building with quality!\n\n**Unlimited Growth Potential:**\n- No cap on team members\n- No restriction on network depth\n- Unlimited earning possibilities\n- Scalable bonus structures\n\n**Focus on Quality:**\n- Active, engaged members\n- Consistent performers\n- Supportive team culture\n- Sustainable growth patterns\n\n**Growth Strategy:**\n- Start with a strong foundation\n- Build relationships, not just numbers\n- Provide ongoing support and training\n- Celebrate team achievements\n\n**Remember:**\n1,000 active members > 10,000 inactive ones\nQuality leadership creates lasting success! 💎",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "Will I get help in growing my team?",
+      "answer": "Yes — AAAO GO provides comprehensive support! 🤝\n\n**Training Resources:**\n- Leadership development programs\n- Team building workshops\n- Communication skills training\n- Performance optimization guides\n\n**Educational Support:**\n- Regular webinars and seminars\n- Success story sharing sessions\n- Best practices documentation\n- Mentorship programs\n\n**Marketing Tools:**\n- Professional presentation materials\n- Social media content templates\n- Referral tracking systems\n- Promotional campaign support\n\n**Community Support:**\n- Leader forums and groups\n- Peer-to-peer learning\n- Success celebration events\n- Problem-solving networks\n\n**Philosophy:**\nWe win together, not alone! Your success is our success, and we're committed to helping you build a thriving team! 🌟",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    },
+    {
+      "question": "What makes AAAO GO different from others in team rewards?",
+      "answer": "Our system is transparent, automated, and real-time! ✨\n\n**Key Differentiators:**\n\n**🔍 Transparency:**\n- Clear earning calculations\n- Open bonus structures\n- Visible team performance\n- No hidden fees or conditions\n\n**🤖 Automation:**\n- No manual counting required\n- Instant bonus calculations\n- Automated rank progressions\n- Real-time updates\n\n**⚡ Real-time Tracking:**\n- Live earning updates\n- Instant notifications\n- Current performance metrics\n- Immediate recognition\n\n**🎯 Fair & Reliable:**\n- Equal opportunities for all\n- Merit-based advancement\n- Consistent reward systems\n- Reliable payment schedules\n\n**Result:**\nYour growth is always recognized and rewarded instantly. No delays, no confusion, no unfair practices — just honest rewards for honest effort! 🏆\n\nHello {username}, your success journey starts now! 🚀",
+      "roles_allowed": [
+        "customer",
+        "driver",
+        "service_provider"
+      ]
+    }
+  ],
+  "Roadmap & Future Plans": {
+    "description": "Strategic, visionary, and motivational information about AAAO Go's future development and expansion plans",
+    "questions": [
+      {
+        "question": "What's coming next in AAAO Go's development?",
+        "answer": "Hello {username}! Let's take a ride into the future! We're launching the complete Service Marketplace with live assistance, workshops, car dealers, and more. We'll integrate Multi-Language Support, AI-powered booking suggestions, and Reward Gamification. We're not just building a service, we're shaping a legacy together!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Will AAAO Go expand to more cities or countries?",
+        "answer": "Absolutely, {username}! After our strong start in UAE, we're targeting KSA, Qatar, Pakistan & key Southeast Asian markets, then expand to the whole world. The AAAO Go journey is just beginning, and we're building a global movement!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Any plans for blockchain or crypto integration?",
+        "answer": "Yes, {username}! We're working on AAAO Utility Token integration – allowing in-app payments, rewards, and even trading within our ecosystem. This will revolutionize how you earn and spend within the AAAO Go platform!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Will corporate and investor partnerships be part of the roadmap?",
+        "answer": "Definitely, {username}! AAAO Go is open to strategic partnerships in ride-hailing, service centers, and logistics. Investor rounds will open with detailed pitch decks and governance transparency. We're building a sustainable future together!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Will the earning system improve or stay the same?",
+        "answer": "Great question, {username}! We'll introduce rank-based multipliers, event bonuses, and region-based competitions to boost member rewards without changing the base plan. Your earning potential will only get better with time!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What's the plan for AAAO Go community growth?",
+        "answer": "Exciting plans ahead, {username}! We'll hold weekly webinars, leaderboard rewards, and launch the AAAO Academy to guide new members. Building a strong, supportive community is at the heart of everything we do!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Will AAAO Go support offline or low-tech users?",
+        "answer": "Absolutely, {username}! A Lite version and SMS/WhatsApp support are under development to reach remote users and elders. We believe everyone deserves access to AAAO Go's opportunities, regardless of their tech comfort level!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Is AAAO Go looking to offer more lifestyle or daily services?",
+        "answer": "Yes, {username}! We'll expand into AAAO Mart (groceries, essentials), AAAO Health, and even Travel & Events under AAAO Explore. We're creating a complete ecosystem for all your daily needs!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Can members vote on future updates or features?",
+        "answer": "Definitely, {username}! Our Suggestion Panel lets active members propose ideas, and we'll run community polls quarterly. Your voice matters in shaping the future of AAAO Go – this is truly a community-driven platform!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "How will AAAO Go ensure long-term stability?",
+        "answer": "Excellent question, {username}! With multiple income streams, service-based revenue, and a strong leadership structure – we're built to last. AAAO Go isn't just a business, it's a sustainable movement designed for generational success!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      }
+    ]
+  },
+  "General Questions About AAAO Go": {
+    "description": "Visionary, smart, clear, and brand-aligned information about AAAO Go's identity, vision, and core values",
+    "questions": [
+      {
+        "question": "What does AAAO mean?",
+        "answer": "Hello {username}! AAAO stands for 'Anything Anytime Anywhere Oriented' — because our mission is to empower your lifestyle by bringing services to your fingertips, wherever and whenever you need them. It's not just an acronym, it's our commitment to being there for you!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What is AAAO Go's slogan?",
+        "answer": "Our slogan is: 'Wherever you go, where and when you want — AAAO Go with you.' This isn't just a line, {username} — it's our promise to be by your side 24/7, no matter where life takes you!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What's the inspiration behind the brand colors – Green & Yellow?",
+        "answer": "Great observation, {username}! 🟡 Yellow represents new beginnings – your onboarding and activation phase. It's energetic and welcoming. 🟢 Green reflects growth, financial freedom, and success – the ultimate destination with AAAO Go. Together, they visualize your journey from starting the mission to reaching lifestyle freedom!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Who is the founder of AAAO Go?",
+        "answer": "The visionary behind AAAO Go is Mr. MI Khan Budda Khel, with over 12 years of experience in fieldwork, marketing, digital platforms, and strategic brand building. He's personally researched on-ground and shaped this platform for real-world results. Specialist across: E-commerce, Digital Systems, MLM Architecture, and Field Market Research. He's passionately transforming lives through smart systems and financial empowerment, {username}!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Is AAAO Go based on real-world research or just an idea?",
+        "answer": "This is a field-born vision, {username}! AAAO Go was developed after 2 years of in-depth road research, covering real user problems, service gaps, and on-ground testing across various verticals. It includes surveys on roads, testing services across cities, and feedback from real drivers, riders & technicians. It's a system born on the streets, not just from behind a desk!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What industries or services does AAAO Go offer?",
+        "answer": "AAAO Go covers Mobility, Tourism, Automotive, Services, Local Experiences, and more, {username}! This includes: Cab & Recovery Services, Packers & Movers, Car Wash & AutoFix, Tyre & Locksmith services, Showrooms, Events, Rentals, Local Experiences, and 50+ additional features, all in one super app!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Is AAAO Go only in UAE?",
+        "answer": "Nope, {username}! AAAO Go is a global vision, starting from UAE, expanding step-by-step across Asia, Gulf & Africa, connecting local service providers with digital access. We're building a worldwide movement!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What makes AAAO Go different from other apps?",
+        "answer": "Smart question, {username}! AAAO Go combines on-demand services, earning opportunities, and real-time onboarding in one place — a true People's App. No app so far integrates such wide-scale services with financial rewards like Passive Income, retirement benefits, Ranks Luxury rewards, and Life insurance all in one platform!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Is AAAO Go just an app or an entire ecosystem?",
+        "answer": "It's an ecosystem, not just an app, {username}! It's part of the I AM AAAO Empire, featuring other branches like AAAO LifeStyles, AAAO Hospitality, AAAO Health, AAAO Foundation, AAAO Technology & more — all under one unified vision of empowerment and growth!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Why should someone join AAAO Go?",
+        "answer": "Because it gives you access + income + independence, {username}! You get to use powerful services — and also earn, grow, and network within a smart system, with multiple bonus types, leadership rankings, and global rewards. It's your gateway to financial freedom!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What are the future goals of AAAO Go?",
+        "answer": "To become Asia's & Africa's leading super-app for service, travel, and passive income, {username}! Our roadmap includes AI automation, cross-border wallets, travel loyalty, and empowering 1 million users by end of 2026. We're building the future of integrated services!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Is AAAO Go open for everyone or only trained users?",
+        "answer": "Everyone's welcome, {username}! AAAO Go is built for the untrained & trained, skilled & freshers, digital & local communities. You'll learn everything step by step inside the app and with AIVA's help. No prior experience required!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Can someone earn even without any investment or invite?",
+        "answer": "Yes, {username}! ✅ You can start for free with basic services or earn through tasks, bonuses, and referrals. As you grow, you unlock higher benefits, auto bonuses, and withdrawals. Your journey to financial freedom starts with zero investment!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "How is AAAO Go contributing to society?",
+        "answer": "With every ride, repair, or service, we're creating jobs, empowering youth, supporting vendors, and funding charity via AAAO Foundation, {username}. We're not just building a business — we're building a better community for everyone!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What is the Vision of AAAO Go?",
+        "answer": "Our vision, {username}, is to empower individuals with services and opportunities in one unified app — building freedom, trust, and sustainability. We envision a ride-hailing platform where drivers earn fairly, customers enjoy reliable services, and communities thrive through innovation. 🟢",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What is the Mission of AAAO Go?",
+        "answer": "To become the #1 trusted multi-service platform — connecting users, service providers, and earners — with automation, transparency, and human support at every step, {username}. AAAO Go is a dynamic and innovative platform designed to redefine urban mobility, ensuring safety, affordability, and convenience while empowering individuals with flexible earning opportunities. 🟢",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Is AAAO Go an MLM or Network Marketing company?",
+        "answer": "Yes, {username} — AAAO Go is a smart system with earning and networking options, using referral-based structures and global-level logic. It rewards effort, not hype — and provides transparent, real-time income tracking. We believe in empowering our community through fair and honest networking opportunities! 🟢",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What is the business model of AAAO Go?",
+        "answer": "AAAO Go runs on a Service + Network + Smart Reward model, {username}: You use or offer services, You refer others, You earn based on a transparent bonus system. Everyone grows — user, provider, and promoter. 🟢",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Who are the Board of Directors (BOD) of AAAO Go?",
+        "answer": "Here's the current BOD with combined 50+ years of experience in tech, logistics, finance, and entrepreneurship, {username}: Mr. MI Khan Budda Khel (Founder & CEO), Mr. Tahir Zaman (COO - Chief Operation Officer), Mr. ABDUS SAMAD (CTO – Tech & System Lead), Mr. Rafi Ullah Wardag (CMO – Marketing Director), Miss. Magdalena (CHRO – Human Capital Lead), Mr. Zubair Ahmad (CFO - Chief Finance Officer). These leaders oversee AAAO Go's operations, innovation, and growth.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Can I check the current BOD or team in the system?",
+        "answer": "Yes, {username}! The AAAO system can fetch the live team data — including updated names, roles, and official bios — all from the internal system linked with the app. 🟢",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What's the main benefit of having multiple bonus streams?",
+        "answer": "Multiple bonuses give members diversified earnings — this means stability, motivation, and reward for different strengths (team building, leadership, time holding, etc.), {username}. 🟩",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Are all bonuses equally available to drivers, service providers, and partners?",
+        "answer": "Yes, {username}! The AAAO Go model is designed to reward every category — whether you're a driver, service provider, ambassador, or business builder, you're included in the bonus system based on your participation. 🟩",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "How can I unlock more bonuses?",
+        "answer": "The more you interact, refer, hold, and help others grow, the more bonuses you unlock — and your rank upgrades help activate higher levels of rewards, {username}. 🟩",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      }
+    ]
+  },
+  "AAAO GO Services": {
+    "description": "Comprehensive information about AAAO GO's wide range of on-demand services, booking processes, and service provider details",
+    "questions": [
+      {
+        "question": "What kind of services does AAAO GO offer?",
+        "answer": "AAAO GO offers a wide range of on-road and on-demand services like car recovery, cab rides, car repairs, tyre services, car unlocking, car wash, packers & movers, helpers, tourism, and showrooms, {username}!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Can I book a helper for loading, unloading, or shifting?",
+        "answer": "Yes, {username}! You can request a Helper through AAAO GO for loading/unloading, minor fixing, and packing tasks, especially when shifting homes or offices.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Do you provide minor fixing helpers for car passing or quick repairs?",
+        "answer": "Yes, {username}! AAAO GO offers minor fixing assistants, especially helpful during car passing processes or roadside troubleshooting.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Who are AAAO GO 'Pink Captains'?",
+        "answer": "Pink Captains are specially onboarded female drivers focused on women's safety and privacy, {username}. They are trained to offer secure rides for females, families, and other permitted users.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Can a male user book a Pink Captain even if there is no female passenger with him?",
+        "answer": "Yes, he can, {username}! 🟢 The system does not block male users from booking Pink Captains. However, the final ride acceptance depends on the Pink Captain's personal filter settings. Each Pink Captain can set her own ride preferences with these filters: ✅ No Male Companion (she avoids rides with males only), ✅ Male Without Female (she allows rides with solo male riders), ✅ Family with Guardian (only rides with female family members or accompanied by guardian). So, if any nearby Pink Captain has allowed bookings with 'Male Without Female', and she receives the offer — she may choose to accept and start the ride. If none of the Pink Captains nearby allow that filter, the system will either offer a regular Captain (non-Pink), or inform the user that no matching Pink Captain is currently available.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Can I book a service from one city and send it to another city?",
+        "answer": "Yes, {username}! Intercity bookings are possible depending on service type and availability.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "How are service providers verified?",
+        "answer": "All service providers go through KYC, training, and approval before being allowed on AAAO GO, {username}. Ratings, reviews, and background checks are part of the process.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Can I see real-time ratings of service providers?",
+        "answer": "Yes, {username}! Before booking, users can view the real-time rating, reviews, and experience level of each service provider.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What if my booked Captain is late?",
+        "answer": "In case of delays, AAAO GO provides live tracking and in-app support, {username}. You can cancel or rebook without penalty if delays exceed a certain limit.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Do you provide service for car unlocking or forgotten keys?",
+        "answer": "Yes, {username}! AAAO GO offers KeyAssist for fast car unlocking and emergency roadside help.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Can I track my service live?",
+        "answer": "Yes, {username}! All services have GPS-enabled live tracking so you can follow the Captain or helper in real time.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "What should I do if I'm not satisfied with a service?",
+        "answer": "You can raise a ticket via the support section, {username}. Your concern will be reviewed, and action will be taken accordingly including refund, rating review, or banning of the provider.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Can I book multiple services at once (like a ride + helper)?",
+        "answer": "Yes, {username}! AAAO GO allows multi-service booking within the same order – for example, a ride with a helper for shifting.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Is there any difference in charges between male and female Captains?",
+        "answer": "Yes, a little bit, {username}. Pricing is standardized, but may vary depending on time, distance, and type of service – gender.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Can Helpers assist in official shifting or company movement?",
+        "answer": "Yes, {username}! We provide corporate-level helpers and packing teams for office shifts or professional relocation projects.",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      },
+      {
+        "question": "Are all your services available 24/7?",
+        "answer": "Most services including rides, recovery, KeyAssist, and helpers are available 24/7, depending on local availability, {username}!",
+        "roles_allowed": [
+          "customer",
+          "driver",
+          "service_provider",
+          "admin"
+        ]
+      }
+    ]
+  }
+}
